@@ -8,12 +8,12 @@
     "Normal": 7.798637616781721e-05,
     "Severe": 4.1173629715053456e-10
   },
-  "forecast_pct_below_normal": 81.81818181818181,
-  "forecast_note": "82% of ensemble members show below-normal rainfall \u2014 high confidence of continued/worsening deficit",
+  "forecast_pct_below_normal": 63.63636363636365,
+  "forecast_note": "Forecast uncertain \u2014 ensemble members split (64% below normal), no strong consensus either way",
   "ndvi_date": "2026-11-01",
   "lst_date": "2026-11-17",
   "rain_soil_date": "2026-09-29",
-  "forecast_issued": "2026-11-29 06:00",
+  "forecast_issued": "2026-11-29 12:00",
   "current_vector": {
     "ndvi_anomaly_z": 1.340323548833614,
     "vci": 73.79181040278901,
@@ -35,24 +35,24 @@
   },
   "forecast_windows": {
     "1_3": {
-      "median_mm": 1.9375,
-      "p10_mm": 0.96875,
-      "p90_mm": 2.5625,
-      "pct_below_normal": 54.54545454545454,
+      "median_mm": 1.84375,
+      "p10_mm": 0.5625,
+      "p90_mm": 2.65625,
+      "pct_below_normal": 72.72727272727273,
       "n_members": 11
     },
     "4_7": {
-      "median_mm": 0.84375,
-      "p10_mm": 0.21875,
-      "p90_mm": 2.375,
-      "pct_below_normal": 100.0,
+      "median_mm": 1.25,
+      "p10_mm": 0.59375,
+      "p90_mm": 7.125,
+      "pct_below_normal": 72.72727272727273,
       "n_members": 11
     },
     "8_15": {
-      "median_mm": 1.0625,
-      "p10_mm": 0.1875,
-      "p90_mm": 1.53125,
-      "pct_below_normal": 90.9090909090909,
+      "median_mm": 6.3125,
+      "p10_mm": 0.40625,
+      "p90_mm": 14.625,
+      "pct_below_normal": 45.45454545454545,
       "n_members": 11
     }
   },
@@ -88,7 +88,7 @@
       "value_z": -2.8224997248536616
     }
   ],
-  "computed_at": "2026-11-29 15:09 UTC",
-  "computed_at_iso": "2026-11-29T15:09:45Z",
+  "computed_at": "2026-11-29 23:45 UTC",
+  "computed_at_iso": "2026-11-29T23:45:35Z",
   "refresh_interval_seconds": 21600
 }
