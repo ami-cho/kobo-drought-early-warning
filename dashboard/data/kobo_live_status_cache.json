@@ -2,18 +2,18 @@
   "region_id": "kobo",
   "status": "Watch",
   "current_class": "Moderate",
-  "current_confidence": 0.9820545084961952,
+  "current_confidence": 0.9821294847619826,
   "class_probabilities": {
-    "Moderate": 0.9820545084961952,
-    "Normal": 0.01794547773721481,
-    "Severe": 1.3766590105642656e-08
+    "Moderate": 0.9821294847619826,
+    "Normal": 0.017870501409738736,
+    "Severe": 1.3828278665748272e-08
   },
   "forecast_pct_below_normal": 72.72727272727273,
   "forecast_note": "73% of ensemble members show below-normal rainfall \u2014 high confidence of continued/worsening deficit",
   "ndvi_date": "2026-11-01",
   "lst_date": "2026-11-17",
-  "rain_soil_date": "2026-09-03",
-  "forecast_issued": "2026-12-03 00:00",
+  "rain_soil_date": "2026-09-04",
+  "forecast_issued": "2026-12-04 00:00",
   "current_vector": {
     "ndvi_anomaly_z": 1.340323548833614,
     "vci": 73.79181040278901,
@@ -27,7 +27,7 @@
     "soil_percentile": 16.0,
     "rain_anomaly_z_lag1": -1.087364553468543,
     "spi_1_lag1": -1.0492177057868028,
-    "spi_3_lag1": -1.4498466013161748,
+    "spi_3_lag1": -1.453377085473723,
     "soil_anomaly_z_lag1": -1.9124671712896055,
     "ndvi_anomaly_z_lag1": 1.0866838134497296,
     "lst_anomaly_z_lag1": -3.950717977290792,
@@ -35,24 +35,24 @@
   },
   "forecast_windows": {
     "1_3": {
-      "median_mm": 0.8125,
-      "p10_mm": 0.15625,
-      "p90_mm": 1.3125,
+      "median_mm": 0.84375,
+      "p10_mm": 0.375,
+      "p90_mm": 1.65625,
       "pct_below_normal": 81.81818181818183,
       "n_members": 11
     },
     "4_7": {
-      "median_mm": 1.046875,
-      "p10_mm": 0.1875,
-      "p90_mm": 4.3125,
-      "pct_below_normal": 72.72727272727273,
+      "median_mm": 1.65625,
+      "p10_mm": 0.25,
+      "p90_mm": 6.375,
+      "pct_below_normal": 54.54545454545454,
       "n_members": 11
     },
     "8_15": {
-      "median_mm": 3.25,
-      "p10_mm": 1.5,
-      "p90_mm": 6.15625,
-      "pct_below_normal": 63.63636363636363,
+      "median_mm": 1.4375,
+      "p10_mm": 0.375,
+      "p90_mm": 4.4375,
+      "pct_below_normal": 81.81818181818183,
       "n_members": 11
     }
   },
@@ -88,7 +88,7 @@
       "value_z": -1.522501523927499
     }
   ],
-  "computed_at": "2026-12-03 06:22 UTC",
-  "computed_at_iso": "2026-12-03T06:22:28Z",
+  "computed_at": "2026-12-04 07:35 UTC",
+  "computed_at_iso": "2026-12-04T07:35:26Z",
   "refresh_interval_seconds": 21600
 }
