@@ -2,32 +2,32 @@
   "region_id": "kobo",
   "status": "Watch",
   "current_class": "Moderate",
-  "current_confidence": 0.9910354503130564,
+  "current_confidence": 0.991410782011719,
   "class_probabilities": {
-    "Moderate": 0.9910354503130564,
-    "Normal": 0.008964501670902358,
-    "Severe": 4.801604125159164e-08
+    "Moderate": 0.991410782011719,
+    "Normal": 0.008589172880104108,
+    "Severe": 4.510817674052615e-08
   },
   "forecast_pct_below_normal": 66.66666666666667,
   "forecast_note": "67% of ensemble members show below-normal rainfall \u2014 high confidence of continued/worsening deficit",
   "ndvi_date": "2026-11-17",
   "lst_date": "2026-11-25",
-  "rain_soil_date": "2026-11-24",
-  "forecast_issued": "2026-12-24 12:00",
+  "rain_soil_date": "2026-11-25",
+  "forecast_issued": "2026-12-24 18:00",
   "current_vector": {
     "ndvi_anomaly_z": 0.8201470171772106,
     "vci": 61.67266049257152,
-    "rainfall_mm": 0.21636585345289527,
-    "rain_anomaly_z": -1.412986082205219,
-    "spi_1": -4.202684089647128,
-    "spi_3": -0.6848103820483914,
-    "spi_12": -1.2043963872978183,
+    "rainfall_mm": 0.13560026603343173,
+    "rain_anomaly_z": -1.4187930290849093,
+    "spi_1": -4.485200730816618,
+    "spi_3": -0.6848103820483917,
+    "spi_12": -1.2043963872978174,
     "lst_anomaly_z": -3.4215681195407432,
     "soil_anomaly_z": 2.273334431553095,
     "soil_percentile": 96.0,
-    "rain_anomaly_z_lag1": 1.0105099136253137,
-    "spi_1_lag1": 1.1726231647162817,
-    "spi_3_lag1": -2.163164020228954,
+    "rain_anomaly_z_lag1": 0.8310107945930896,
+    "spi_1_lag1": 1.0267629180721778,
+    "spi_3_lag1": -2.2064208540385373,
     "soil_anomaly_z_lag1": -1.330808396629814,
     "ndvi_anomaly_z_lag1": 1.340323548833614,
     "lst_anomaly_z_lag1": -4.269486168860386,
@@ -35,23 +35,23 @@
   },
   "forecast_windows": {
     "1_3": {
-      "median_mm": 0.15625,
+      "median_mm": 0.21875,
       "p10_mm": 0.0625,
-      "p90_mm": 0.40625,
+      "p90_mm": 0.34375,
       "pct_below_normal": 100.0,
       "n_members": 11
     },
     "4_7": {
-      "median_mm": 0.125,
-      "p10_mm": 0.03125,
-      "p90_mm": 0.40625,
+      "median_mm": 0.53125,
+      "p10_mm": 0.125,
+      "p90_mm": 1.34375,
       "pct_below_normal": 100.0,
       "n_members": 11
     },
     "8_15": {
-      "median_mm": 20.8125,
-      "p10_mm": 10.375,
-      "p90_mm": 28.96875,
+      "median_mm": 17.15625,
+      "p10_mm": 9.21875,
+      "p90_mm": 51.3125,
       "pct_below_normal": 0.0,
       "n_members": 11
     }
@@ -60,7 +60,7 @@
     {
       "feature": "rain_anomaly_z",
       "coefficient": -1.273476673654897,
-      "value_z": -1.6125927519393548
+      "value_z": -1.6193956227060458
     },
     {
       "feature": "ndvi_anomaly_z",
@@ -70,7 +70,7 @@
     {
       "feature": "rain_anomaly_z_lag1",
       "coefficient": -0.5197725945884922,
-      "value_z": 1.2263319508995316
+      "value_z": 1.0164488348015253
     },
     {
       "feature": "lst_anomaly_z",
@@ -85,10 +85,10 @@
     {
       "feature": "spi_3",
       "coefficient": 0.4250323086996575,
-      "value_z": -0.7735900891688363
+      "value_z": -0.7735900891688368
     }
   ],
-  "computed_at": "2026-12-24 22:32 UTC",
-  "computed_at_iso": "2026-12-24T22:32:34Z",
+  "computed_at": "2026-12-25 04:49 UTC",
+  "computed_at_iso": "2026-12-25T04:49:17Z",
   "refresh_interval_seconds": 21600
 }
