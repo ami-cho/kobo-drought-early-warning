@@ -13,7 +13,7 @@
   "ndvi_date": "2026-11-17",
   "lst_date": "2026-11-25",
   "rain_soil_date": "2026-11-26",
-  "forecast_issued": "2026-12-26 06:00",
+  "forecast_issued": "2026-12-26 12:00",
   "current_vector": {
     "ndvi_anomaly_z": 0.8201470171772106,
     "vci": 61.67266049257152,
@@ -35,24 +35,24 @@
   },
   "forecast_windows": {
     "1_3": {
-      "median_mm": 0.1875,
-      "p10_mm": 0.09375,
-      "p90_mm": 0.28125,
+      "median_mm": 0.09375,
+      "p10_mm": 0.0,
+      "p90_mm": 0.4375,
       "pct_below_normal": 100.0,
       "n_members": 11
     },
     "4_7": {
-      "median_mm": 5.90625,
-      "p10_mm": 4.90625,
-      "p90_mm": 18.625,
-      "pct_below_normal": 9.090909090909092,
+      "median_mm": 6.3125,
+      "p10_mm": 3.21875,
+      "p90_mm": 15.34375,
+      "pct_below_normal": 0.0,
       "n_members": 11
     },
     "8_15": {
-      "median_mm": 22.9375,
-      "p10_mm": 11.28125,
-      "p90_mm": 37.625,
-      "pct_below_normal": 0.0,
+      "median_mm": 22.1875,
+      "p10_mm": 3.6875,
+      "p90_mm": 35.71875,
+      "pct_below_normal": 9.090909090909092,
       "n_members": 11
     }
   },
@@ -88,7 +88,7 @@
       "value_z": -0.7735900891688368
     }
   ],
-  "computed_at": "2026-12-26 12:32 UTC",
-  "computed_at_iso": "2026-12-26T12:32:01Z",
+  "computed_at": "2026-12-26 21:27 UTC",
+  "computed_at_iso": "2026-12-26T21:27:57Z",
   "refresh_interval_seconds": 21600
 }
