@@ -8,12 +8,12 @@
     "Normal": 0.9788861157477695,
     "Severe": 4.4940902116845825e-10
   },
-  "forecast_pct_below_normal": 15.15151515151515,
-  "forecast_note": "Forecast uncertain \u2014 ensemble members split (15% below normal), no strong consensus either way",
+  "forecast_pct_below_normal": 9.09090909090909,
+  "forecast_note": "Forecast uncertain \u2014 ensemble members split (9% below normal), no strong consensus either way",
   "ndvi_date": "2026-11-17",
   "lst_date": "2026-11-25",
   "rain_soil_date": "2026-11-01",
-  "forecast_issued": "2027-01-01 06:00",
+  "forecast_issued": "2027-01-01 12:00",
   "current_vector": {
     "ndvi_anomaly_z": 0.8201470171772106,
     "vci": 61.67266049257152,
@@ -35,23 +35,23 @@
   },
   "forecast_windows": {
     "1_3": {
-      "median_mm": 16.75,
-      "p10_mm": 11.9375,
-      "p90_mm": 24.125,
+      "median_mm": 17.0,
+      "p10_mm": 12.125,
+      "p90_mm": 23.9375,
       "pct_below_normal": 0.0,
       "n_members": 11
     },
     "4_7": {
-      "median_mm": 3.0,
-      "p10_mm": 1.34375,
-      "p90_mm": 8.71875,
-      "pct_below_normal": 45.45454545454545,
+      "median_mm": 4.5,
+      "p10_mm": 1.46875,
+      "p90_mm": 8.03125,
+      "pct_below_normal": 27.27272727272727,
       "n_members": 11
     },
     "8_15": {
-      "median_mm": 40.8125,
-      "p10_mm": 22.59375,
-      "p90_mm": 64.90625,
+      "median_mm": 55.875,
+      "p10_mm": 26.21875,
+      "p90_mm": 80.53125,
       "pct_below_normal": 0.0,
       "n_members": 11
     }
@@ -88,7 +88,7 @@
       "value_z": 1.75760615093913
     }
   ],
-  "computed_at": "2027-01-01 14:51 UTC",
-  "computed_at_iso": "2027-01-01T14:51:33Z",
+  "computed_at": "2027-01-01 23:18 UTC",
+  "computed_at_iso": "2027-01-01T23:18:58Z",
   "refresh_interval_seconds": 21600
 }
