@@ -1,94 +1,94 @@
 {
   "region_id": "kobo",
-  "status": "Watch",
-  "current_class": "Moderate",
-  "current_confidence": 0.9946251327196998,
+  "status": "Normal",
+  "current_class": "Normal",
+  "current_confidence": 0.9788861157477695,
   "class_probabilities": {
-    "Moderate": 0.9946251327196998,
-    "Normal": 0.005374787438075988,
-    "Severe": 7.98422242436089e-08
+    "Moderate": 0.021113883802821448,
+    "Normal": 0.9788861157477695,
+    "Severe": 4.4940902116845825e-10
   },
-  "forecast_pct_below_normal": 21.21212121212121,
-  "forecast_note": "Only 21% of ensemble members show below-normal rainfall \u2014 possible relief, monitor for improvement",
+  "forecast_pct_below_normal": 18.18181818181818,
+  "forecast_note": "Forecast uncertain \u2014 ensemble members split (18% below normal), no strong consensus either way",
   "ndvi_date": "2026-11-17",
   "lst_date": "2026-11-25",
-  "rain_soil_date": "2026-11-30",
-  "forecast_issued": "2026-12-31 12:00",
+  "rain_soil_date": "2026-11-01",
+  "forecast_issued": "2026-12-31 18:00",
   "current_vector": {
     "ndvi_anomaly_z": 0.8201470171772106,
     "vci": 61.67266049257152,
-    "rainfall_mm": 0.0,
-    "rain_anomaly_z": -1.4285425222401873,
-    "spi_1": -4.753424308822899,
-    "spi_3": -0.8663052511625428,
-    "spi_12": -1.4285571582773866,
+    "rainfall_mm": 46.97350795962283,
+    "rain_anomaly_z": 1.9487952052449544,
+    "spi_1": 1.8565469414625755,
+    "spi_3": 0.6894258566475664,
+    "spi_12": -1.138770401893034,
     "lst_anomaly_z": -3.4215681195407432,
-    "soil_anomaly_z": 2.273334431553095,
-    "soil_percentile": 96.0,
-    "rain_anomaly_z_lag1": 0.5882628432269095,
-    "spi_1_lag1": 0.8164476316921527,
-    "spi_3_lag1": -2.5124124112969666,
-    "soil_anomaly_z_lag1": -1.330808396629814,
+    "soil_anomaly_z": 1.0077386862359727,
+    "soil_percentile": 88.0,
+    "rain_anomaly_z_lag1": -0.31793958367084457,
+    "spi_1_lag1": -0.17960454723528535,
+    "spi_3_lag1": -1.0365736163798447,
+    "soil_anomaly_z_lag1": -0.055604369606046505,
     "ndvi_anomaly_z_lag1": 1.340323548833614,
     "lst_anomaly_z_lag1": -4.269486168860386,
     "vci_lag1": 73.79181040278901
   },
   "forecast_windows": {
     "1_3": {
-      "median_mm": 16.59375,
-      "p10_mm": 14.40625,
-      "p90_mm": 22.8125,
+      "median_mm": 22.21875,
+      "p10_mm": 16.1875,
+      "p90_mm": 24.875,
       "pct_below_normal": 0.0,
       "n_members": 11
     },
     "4_7": {
-      "median_mm": 1.5,
-      "p10_mm": 0.3125,
-      "p90_mm": 3.59375,
-      "pct_below_normal": 63.63636363636363,
+      "median_mm": 2.4375,
+      "p10_mm": 0.40625,
+      "p90_mm": 8.53125,
+      "pct_below_normal": 54.54545454545454,
       "n_members": 11
     },
     "8_15": {
-      "median_mm": 33.65625,
-      "p10_mm": 19.3125,
-      "p90_mm": 59.1875,
+      "median_mm": 45.53125,
+      "p10_mm": 21.625,
+      "p90_mm": 76.84375,
       "pct_below_normal": 0.0,
       "n_members": 11
     }
   },
   "top_drivers": [
     {
-      "feature": "rain_anomaly_z",
-      "coefficient": -1.273476673654897,
-      "value_z": -1.6308172084980668
+      "feature": "vci",
+      "coefficient": 1.068901242077496,
+      "value_z": 0.8783313139319164
     },
     {
-      "feature": "ndvi_anomaly_z",
-      "coefficient": 1.1028071154693389,
-      "value_z": 1.1368377258258102
-    },
-    {
-      "feature": "rain_anomaly_z_lag1",
-      "coefficient": -0.5197725945884922,
-      "value_z": 0.7326106926767456
-    },
-    {
-      "feature": "lst_anomaly_z",
-      "coefficient": -0.5134790482448265,
-      "value_z": -5.293464696246651
-    },
-    {
-      "feature": "soil_anomaly_z",
-      "coefficient": 0.5076870285635139,
-      "value_z": 2.4063550297393936
+      "feature": "spi_3_lag1",
+      "coefficient": 1.0498388362015534,
+      "value_z": -1.1643477276137506
     },
     {
       "feature": "spi_3",
-      "coefficient": 0.4250323086996575,
-      "value_z": -0.9868544389775964
+      "coefficient": 0.999273884182575,
+      "value_z": 0.8411971461926174
+    },
+    {
+      "feature": "rain_anomaly_z",
+      "coefficient": 0.816008318537443,
+      "value_z": 2.32575283968116
+    },
+    {
+      "feature": "spi_1_lag1",
+      "coefficient": -0.514191886863478,
+      "value_z": -0.1832014925146867
+    },
+    {
+      "feature": "ndvi_anomaly_z_lag1",
+      "coefficient": 0.5022782182216147,
+      "value_z": 1.75760615093913
     }
   ],
-  "computed_at": "2026-12-31 23:13 UTC",
-  "computed_at_iso": "2026-12-31T23:13:43Z",
+  "computed_at": "2027-01-01 05:34 UTC",
+  "computed_at_iso": "2027-01-01T05:34:51Z",
   "refresh_interval_seconds": 21600
 }
